@@ -20,7 +20,7 @@ I enjoy building software that bridges the gap between digital tools and the phy
   <a href="https://github.com/Daydream-Robotics/Robot-Core"><img src="assets/repos/robot-core.svg" alt="Robot-Core — Daydream-Robotics/Robot-Core" width="320" height="170" /></a>
   <a href="https://github.com/its-agn/DAVE"><img src="assets/repos/dave.svg" alt="DAVE — its-agn/DAVE" width="320" height="170" /></a>
   <a href="https://github.com/BAAA-Hacks/cad-vision"><img src="assets/repos/cadvision.svg" alt="CADVision — BAAA-Hacks/cad-vision" width="320" height="170" /></a>
-  <a href="https://github.com/KXR-UCF/lti"><img src="assets/repos/lti.svg" alt="KXR — KXR-UCF/lti" width="320" height="170" /></a>
+  <a href="https://github.com/KXR-UCF/lti"><img src="assets/repos/kxr.svg" alt="KXR — KXR-UCF/lti" width="320" height="170" /></a>
 </p>
 
 ## Toolbox
